@@ -31,7 +31,7 @@ GAIA's value proposition lies in its emphasis on **real-world relevance**, **int
 
 ## smolagents (https://github.com/huggingface/smolagents)
 
-![](/assets/images/agents/smolAgents-GAIA-benchmark.png)
+![](/assets/images/agents/smolAgents-GAIA-benchmark.webp)
 
 ## AI Agents
 

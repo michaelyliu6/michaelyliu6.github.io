@@ -4,6 +4,9 @@ date = 2025-02-15T07:07:07+01:00
 draft = false
 ShowToc = true
 TocOpen = true
+description = 'How RLHF works end to end: training a reward model on human comparisons, then optimizing the policy with PPO, term by term.'
+math = true
+aliases = ['/posts/rl-in-llms/']
 +++
 
 Reinforcement Learning from Human Feedback (RLHF) is a technique used to fine-tune large language models (LLMs) to better align with human preferences. It involves training a reward model based on human feedback and then using reinforcement learning to optimize the LLM's policy to maximize the reward.
@@ -37,7 +40,7 @@ The goal of reward model training is to create a model that can predict the qual
 <details>
 <summary>See Anthropic's Data Collection Interface </summary>
 
-![Anthropic's Data Collection Interface](/assets/images/rl_in_llms/anthropic_data_collection_interface.png)
+![Anthropic's Data Collection Interface](/assets/images/rl_in_llms/anthropic_data_collection_interface.webp)
 
 </details>
 

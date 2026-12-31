@@ -7,7 +7,7 @@ hideCitation = true
 +++
 
 ## GPT-2 Transformer Implementation and Mechanistic Interpretability Experimentation
-![GPT-2 Transformer](/assets/images/gpt2-transformer-image.png)
+![GPT-2 Transformer](/assets/images/gpt2-transformer-image.webp)
 
 
 A comprehensive implementation and exploration of transformer-based language models, focusing on GPT-2 architecture and mechanistic interpretability. This project features three main components: 
@@ -31,7 +31,7 @@ Built with PyTorch, [TransformerLens](https://github.com/TransformerLensOrg/Tran
 - ARENA Chapter 1: Transformer Interpretability - <a href="https://arena-chapter1-transformer-interp.streamlit.app/">https://arena-chapter1-transformer-interp.streamlit.app/</a><br>
 - ML Alignment Bootcamp (MLAB) - <a href="https://github.com/Kiv/mlab2">https://github.com/Kiv/mlab2</a><br>
 - Attention Is All You Need - <a href="https://arxiv.org/pdf/1706.03762">https://arxiv.org/pdf/1706.03762</a><br>
-- Language Models are Unsupervised Multitask Learners (GPT-2) - <a href="https://arxiv.org/pdf/2005.14165">https://arxiv.org/pdf/2005.14165</a><br>
+- Language Models are Unsupervised Multitask Learners (GPT-2) - <a href="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf">https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf</a><br>
 - Language Models are Few-Shot Learners (GPT-3) - <a href="https://arxiv.org/pdf/2005.14165">https://arxiv.org/pdf/2005.14165</a><br>
 - What is a Transformer? (Transformer Walkthrough Part 1/2) - <a href="https://youtu.be/bOYE6E8JrtU?si=aZ2KFIXRjOyxWr52">https://youtu.be/bOYE6E8JrtU?si=aZ2KFIXRjOyxWr52</a><br>
 - A Mathematical Framework for Transformer Circuits - <a href="https://transformer-circuits.pub/2021/framework/index.html">https://transformer-circuits.pub/2021/framework/index.html</a><br>
@@ -43,7 +43,7 @@ Built with PyTorch, [TransformerLens](https://github.com/TransformerLensOrg/Tran
 
 
 ## Reinforcement Learning Implementations
-![Reinforcement Learning](/assets/images/rl-project-image.png)
+![Reinforcement Learning](/assets/images/rl-project-image.webp)
 
 
 This project implements a range of RL techniques, culminating in Reinforcement Learning from Human Feedback (RLHF) for transformer language models. It demonstrates a progression from basic RL (multi-armed bandits, Q-learning) to advanced methods (DQN, PPO, and RLHF). This project features four main components:
@@ -84,7 +84,7 @@ Built with PyTorch, OpenAI Gym, and integrated with Weights & Biases for experim
 ---
 
 ## LLM Evaluation and Agent Framework
-![LLM Evaluation](/assets/images/llm-eval-image.png)
+![LLM Evaluation](/assets/images/llm-eval-image.webp)
 
 This project investigates the emergent behaviors of Large Language Models (LLMs) through a rigorous evaluation framework, emphasizing AI safety and alignment. The work encompasses the development and assessment of LLM-based agents, the automated generation of adversarial test cases, and the application of the [`inspect`](https://inspect.ai-safety-institute.org.uk/) library for structured evaluation. Key areas of investigation include:
 
@@ -125,7 +125,7 @@ This project investigates the emergent behaviors of Large Language Models (LLMs)
 ---
 
 ## Diffusion and Multimodal Models Implementation
-![Diffusion Models](/assets/images/diffusion-image.png)
+![Diffusion Models](/assets/images/diffusion-image.webp)
 
 
 A comprehensive implementation of a 2 MLP layer + U-Net diffusion models and multimodal architectures from scratch. This project features implementations of Denoising Diffusion Probabilistic Models (DDPM), Denoising Diffusion Implicit Models (DDIM), and CLIP (Contrastive Language-Image Pre-training). The codebase includes sophisticated U-Net architectures with attention mechanisms, classifier and CLIP guidance techniques for conditional generation, and various sampling methods. 

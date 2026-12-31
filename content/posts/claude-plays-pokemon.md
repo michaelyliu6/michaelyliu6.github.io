@@ -2,6 +2,7 @@
 title: "Claude Plays Pokemon"
 date: 2025-03-03T10:00:00-05:00
 draft: false
+description: "A close look at the scaffolding behind Claude playing Pokemon Red: the core loop, the prompt, the tools and how well it all works."
 ---
 
 
@@ -90,7 +91,7 @@ The knowledge base gives Claude access to **long term memory**. It is a dictiona
 <details>
 <summary>Example <code>update_knowledge_base -edit section: current_status</code> call</summary>
 
-![Knowledge Base Screenshot](/assets/images/claude-plays-pokemon/knowledge-base-update.png)
+![Knowledge Base Screenshot](/assets/images/claude-plays-pokemon/knowledge-base-update.webp)
 
 <pre>
 Current Status:
@@ -190,7 +191,7 @@ Claude has three specialized tools that provide different capabilities for inter
 
 Each time Claude uses the `use_emulator` tool or `navigator` tool, it receives a screenshot that comes with an information overlay containing critical game state data parsed directly from the game's RAM:
 
-![Screenshot with Overlay](/assets/images/claude-plays-pokemon/screenshot-with-overlay.png)
+![Screenshot with Overlay](/assets/images/claude-plays-pokemon/screenshot-with-overlay.webp)
 
 - **Player Information**: 
   - Rival name (e.g., `Rival: GARY`)
@@ -223,7 +224,7 @@ The overlay includes information about walkable tiles on the current screen, hel
 
 ## Visual Guide
 
-![Visual Guide](/assets/images/claude-plays-pokemon/claude-pokemon.png)
+![Visual Guide](/assets/images/claude-plays-pokemon/claude-pokemon.webp)
 
 
 ## Analysis: How Well Does Claude Actually Play?
