@@ -8,7 +8,7 @@ disableKinds: [RSS, taxonomy, term]
 
 params:
     author: Michael Liu
-    description: Software engineer at AWS Security. Interested in AI safety and alignment.
+    description: Software engineer at AWS Security. Currently learning more about economics.
     images: [/assets/images/og.png]
     defaultTheme: auto
     hideFooter: true
