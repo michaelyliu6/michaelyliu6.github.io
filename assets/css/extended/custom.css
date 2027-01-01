@@ -20,15 +20,9 @@ a:focus-visible, button:focus-visible, img:focus-visible { outline: 2px solid va
 
 .home-section { margin-bottom: 56px; }
 .home-section > h2 { margin-bottom: 8px; font-size: 26px; }
-.post-list { padding: 0; list-style: none; }
-.post-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 24px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--border); }
-.post-list li:last-child { border-bottom: 0; }
-.post-list a { font-size: 18px; font-weight: 600; line-height: 1.35; }
-.post-list a:hover, .project-card a:hover, .more { color: var(--accent); }
-.post-list time { font-size: 14px; color: var(--secondary); white-space: nowrap; }
-.post-list p { grid-column: 1; font-size: 15px; line-height: 1.55; color: var(--secondary); }
 
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px var(--gap); margin-top: 16px; }
+.project-card a:hover { color: var(--accent); }
 .project-card { position: relative; }
 .project-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
 .project-card h3 { margin-top: 12px; font-size: 18px; line-height: 1.35; }
@@ -52,8 +46,6 @@ a:focus-visible, button:focus-visible, img:focus-visible { outline: 2px solid va
   #menu li + li { margin-inline-start: 18px; }
 }
 @media (max-width: 480px) {
-  .post-list time { grid-row: 1; grid-column: 1; }
-  .post-list li { grid-template-columns: minmax(0, 1fr); }
   .project-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
