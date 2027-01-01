@@ -1,6 +1,9 @@
 baseURL: https://michaelyliu6.github.io
 languageCode: en-us
-title: ML's Blog
+title: Michael Liu
+
+# No blog, so no feeds, tags or categories
+disableKinds: [RSS, taxonomy, term]
 
 theme: ["PaperMod"]
 
@@ -32,21 +35,21 @@ params:
     ShowToc: true
     TocOpen: true
     
-    description: Michael Liu's machine learning blog. Notes and projects on AI safety, alignment, reinforcement learning, transformers and diffusion models.
+    description: Michael Liu is a software engineer working on projects in AI safety, alignment, reinforcement learning, transformers and diffusion models.
     images:
         - /assets/images/og.png
 
     home:
         title: Michael Liu
         intro: |
-            Hi there! I'm a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society. This is my machine learning blog.
+            Hi there! I'm a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society.
 
             Please feel free to [reach out](mailto:michaelyliu6@gmail.com) if you have any questions or want to chat.
         banner:
             image: /assets/images/denoise.webp
             alt: A strip of colored pixels, pure noise on the left, resolving into a smooth blue to orange gradient on the right.
-            caption: From noise to a color gradient, the idea behind my toy diffusion model
-            link: /posts/toy_diffusion_model/
+            caption: From noise to a color gradient, the idea behind diffusion models
+            link: /projects/#diffusion-and-multimodal-models-implementation
 
     socialIcons: # optional
       - name: "GitHub"
@@ -57,8 +60,6 @@ params:
         url: "mailto:michaelyliu6@gmail.com"   
       - name: "X"
         url: "https://x.com/michaelyliu6"   
-      - name: "RSS"
-        url: "/index.xml"
       - name: "BuyMeACoffee"
         url: "https://buymeacoffee.com/myliu6"
 
@@ -67,10 +68,6 @@ params:
 
 menu:
     main:
-        - identifier: posts
-          name: Posts
-          url: /posts/
-          weight: 10
         - identifier: projects
           name: Projects
           url: /projects/

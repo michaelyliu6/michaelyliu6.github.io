@@ -14,15 +14,6 @@
 {{- end }}
 
 <section class="home-section">
-  <h2>Writing</h2>
-  {{- $posts := where site.RegularPages "Section" "posts" }}
-  {{ partial "post_list.html" (first 8 $posts) }}
-  {{- if gt (len $posts) 8 }}
-  <p><a class="more" href="{{ "posts/" | relURL }}">All posts</a></p>
-  {{- end }}
-</section>
-
-<section class="home-section">
   <h2>Projects</h2>
   <div class="project-grid">
     {{- range site.Data.projects }}

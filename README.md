@@ -4,12 +4,13 @@ Source for <https://michaelyliu6.github.io/>, built with [Hugo](https://gohugo.i
 
 ```bash
 git clone --recurse-submodules https://github.com/michaelyliu6/michaelyliu6.github.io.git
-hugo server -D   # preview with drafts at http://localhost:1313
+hugo server   # preview at http://localhost:1313
 ```
 
 Pushing to `main` builds and deploys through GitHub Actions. `public/` is build output and is not committed.
 
-- `content/`: posts and pages. Set `math = true` in a post's front matter to load MathJax.
+- `content/`: pages. Set `math: true` in a page's front matter to load MathJax.
+- `drafts/`: unfinished writing. Not built or published.
 - `static/assets/images/`: images, referenced as `/assets/images/...`.
 - `data/projects.yaml`: project cards on the home page.
 - `hugo.yaml`: home page intro, menu and social links.
