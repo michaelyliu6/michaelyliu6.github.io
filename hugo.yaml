@@ -35,7 +35,7 @@ params:
     ShowToc: true
     TocOpen: true
     
-    description: Michael Liu is a software engineer working on projects in AI safety, alignment, reinforcement learning, transformers and diffusion models.
+    description: Michael Liu is a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society.
     images:
         - /assets/images/og.png
 
@@ -49,7 +49,6 @@ params:
             image: /assets/images/denoise.webp
             alt: A strip of colored pixels, pure noise on the left, resolving into a smooth blue to orange gradient on the right.
             caption: From noise to a color gradient, the idea behind diffusion models
-            link: /projects/#diffusion-and-multimodal-models-implementation
 
     socialIcons: # optional
       - name: "GitHub"
@@ -68,10 +67,6 @@ params:
 
 menu:
     main:
-        - identifier: projects
-          name: Projects
-          url: /projects/
-          weight: 15
         - identifier: learning-resources
           name: Resources
           url: /learning-resources/

@@ -5,25 +5,11 @@
   <div class="hero-intro">{{ .intro | $.Page.RenderString (dict "display" "block") }}</div>
   {{ partial "social_icons.html" (dict) }}
   {{- with .banner }}
-  <a class="hero-art" href="{{ .link | relURL }}">
+  <figure class="hero-art">
     <img class="nozoom" src="{{ .image | relURL }}" width="1440" height="240" alt="{{ .alt }}">
-    <span>{{ .caption }}</span>
-  </a>
+    <figcaption>{{ .caption }}</figcaption>
+  </figure>
   {{- end }}
 </header>
 {{- end }}
-
-<section class="home-section">
-  <h2>Projects</h2>
-  <div class="project-grid">
-    {{- range site.Data.projects }}
-    <article class="project-card">
-      <img class="nozoom" src="{{ .image | relURL }}" width="1024" height="768" loading="lazy" alt="">
-      <h3><a href="{{ .page | relURL }}">{{ .title }}</a></h3>
-      <p>{{ .summary }}</p>
-      <a class="repo" href="{{ .repo }}" aria-label="Code on GitHub: {{ .title }}">Code on GitHub</a>
-    </article>
-    {{- end }}
-  </div>
-</section>
 {{- end }}

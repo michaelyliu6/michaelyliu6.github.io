@@ -15,20 +15,7 @@ a:focus-visible, button:focus-visible, img:focus-visible { outline: 2px solid va
 .hero .social-icons { margin-inline-start: -10px; }
 .hero-art { display: block; margin-top: 28px; }
 .hero-art img { width: 100%; height: auto; border-radius: var(--radius); image-rendering: pixelated; }
-.hero-art span { display: block; margin-top: 8px; font-size: 14px; color: var(--secondary); }
-.hero-art:hover span { color: var(--accent); }
-
-.home-section { margin-bottom: 56px; }
-.home-section > h2 { margin-bottom: 8px; font-size: 26px; }
-
-.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px var(--gap); margin-top: 16px; }
-.project-card a:hover { color: var(--accent); }
-.project-card { position: relative; }
-.project-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
-.project-card h3 { margin-top: 12px; font-size: 18px; line-height: 1.35; }
-.project-card h3 a::after { content: ""; position: absolute; inset: 0; }
-.project-card p { margin: 6px 0; font-size: 15px; line-height: 1.55; color: var(--secondary); }
-.project-card .repo { position: relative; z-index: 1; display: inline-block; padding: 4px 0; font-size: 14px; color: var(--accent); }
+.hero-art figcaption { display: block; margin-top: 8px; font-size: 14px; color: var(--secondary); }
 
 /* Images in posts */
 .post-content img { height: auto; }
@@ -44,9 +31,6 @@ a:focus-visible, button:focus-visible, img:focus-visible { outline: 2px solid va
   .hero-intro { font-size: 17px; }
   .post-title { font-size: 32px; }
   #menu li + li { margin-inline-start: 18px; }
-}
-@media (max-width: 480px) {
-  .project-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Wide equations scroll instead of stretching the page on phones */
