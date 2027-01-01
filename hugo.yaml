@@ -29,20 +29,24 @@ params:
     ShowPostNavLinks: true
     ShowBreadCrumbs: true
     ShowCodeCopyButtons: true
-    math: true
     ShowToc: true
     TocOpen: true
     
-    homeInfoParams:
-      Title: Welcome to the ML's Blog 👋
-      Content: >
-        Hi there! Welcome to Michael Liu's Machine Learning Blog. I am a software engineer that is interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society.
+    description: Michael Liu's machine learning blog. Notes and projects on AI safety, alignment, reinforcement learning, transformers and diffusion models.
+    images:
+        - /assets/images/og.png
 
-        <br><br>
+    home:
+        title: Michael Liu
+        intro: |
+            Hi there! I'm a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society. This is my machine learning blog.
 
-
-        Please feel free to reach out to me if you have any questions or want to chat.
-        
+            Please feel free to [reach out](mailto:michaelyliu6@gmail.com) if you have any questions or want to chat.
+        banner:
+            image: /assets/images/denoise.webp
+            alt: A strip of colored pixels, pure noise on the left, resolving into a smooth blue to orange gradient on the right.
+            caption: From noise to a color gradient, the idea behind my toy diffusion model
+            link: /posts/toy_diffusion_model/
 
     socialIcons: # optional
       - name: "GitHub"
@@ -51,7 +55,7 @@ params:
         url: "https://www.linkedin.com/in/michael-liu-a14932197/"
       - name: "Email"
         url: "mailto:michaelyliu6@gmail.com"   
-      - name: "Twitter"
+      - name: "X"
         url: "https://x.com/michaelyliu6"   
       - name: "RSS"
         url: "/index.xml"
@@ -60,13 +64,6 @@ params:
 
     assets:
         disableHLJS: true
-        favicon: "<link / abs url>"
-    
-    customCSS:
-        - "/css/custom.css"
-    
-    customJS:
-        - "/js/zoom.js"
 
 menu:
     main:
@@ -79,11 +76,12 @@ menu:
           url: /projects/
           weight: 15
         - identifier: learning-resources
-          name: Learning Resources
+          name: Resources
           url: /learning-resources/
           weight: 17
         - identifier: resume
           name: Resume
+          # No leading slash: Hugo lowercases the path if there is one, which breaks the link
           url: Michael_Liu_Resume_2025_Aug.pdf
           weight: 18
         - identifier: about

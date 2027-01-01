@@ -1,0 +1,21 @@
+# Cards on the home page. Full write-ups live in content/projects.md.
+- title: GPT-2 and mechanistic interpretability
+  summary: GPT-2 from scratch with KV caching and sampling, plus tools for studying induction heads, circuits and superposition.
+  image: /assets/images/gpt2-transformer-image.webp
+  page: /projects/#gpt-2-transformer-implementation-and-mechanistic-interpretability-experimentation
+  repo: https://github.com/michaelyliu6/transformers
+- title: Reinforcement learning
+  summary: From bandits and Q-learning to DQN, PPO and a complete RLHF training loop for transformer language models.
+  image: /assets/images/rl-project-image.webp
+  page: /projects/#reinforcement-learning-implementations
+  repo: https://github.com/michaelyliu6/reinforcement-learning
+- title: LLM evaluations and agents
+  summary: An alignment-faking replication, model-written eval datasets and a WikiGame agent, evaluated with Inspect.
+  image: /assets/images/llm-eval-image.webp
+  page: /projects/#llm-evaluation-and-agent-framework
+  repo: https://github.com/michaelyliu6/llm-evals
+- title: Diffusion and multimodal models
+  summary: DDPM and DDIM with an attention U-Net, classifier and CLIP guidance, and CLIP itself.
+  image: /assets/images/diffusion-image.webp
+  page: /projects/#diffusion-and-multimodal-models-implementation
+  repo: https://github.com/michaelyliu6/diffusion

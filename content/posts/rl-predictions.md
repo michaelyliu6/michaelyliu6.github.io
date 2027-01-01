@@ -4,6 +4,8 @@ date = 2025-02-16T07:07:07+01:00
 draft = false
 showToc = true
 TocOpen = true
+description = 'Pre-training is commoditizing. Why environments, reward design and experimentation compute make RL the next moat.'
+aliases = ['/posts/predictions/']
 +++
 
 

@@ -13,7 +13,9 @@ I'm currently seeking roles in AI development. You can view my <a href="/Michael
 
 ## Professional Background
 
-I most recently served as a Software Development Engineer II at Amazon Web Services (AWS), where I was a key member of the Data Transfer Metering team. Our system processed 140 PB of data and $11 million in revenue daily, serving as a critical component of AWS's infrastructure. During my tenure, I:
+I'm a Software Development Engineer II at Amazon Web Services (AWS) in AWS Security, on a new team centralizing physical security device information and management across Amazon.
+
+From 2022 to 2024 I was a key member of the Data Transfer Metering team in AWS's EC2 Core Platform organization. Our system processed 140 PB of data and $11 million in revenue daily, serving as a critical component of AWS's infrastructure. During my tenure, I:
 - Led cross-team initiatives for automating AWS region builds
 - Implemented storage optimizations resulting in ~600PB/month savings
 - Maintained 24/7 system reliability through on-call rotations and incident response
@@ -56,13 +58,13 @@ I'm learning about:
 
 ![This is normal](/assets/images/memes/this-is-normal.png)
 
-![mode covering vs mode seeking](/assets/images/memes/mode-cover-vs-seeking.png)
+![mode covering vs mode seeking](/assets/images/memes/mode-cover-vs-seeking.webp)
 
-![Shoggoth](/assets/images/memes/shoggoth.png)
+![Shoggoth](/assets/images/memes/shoggoth.webp)
 
-![performance](/assets/images/memes/performance.png)
+![performance](/assets/images/memes/performance.webp)
 
-![bitter lesson](/assets/images/memes/bitter-lesson.png)
+![bitter lesson](/assets/images/memes/bitter-lesson.webp)
 
 
 ## Connect With Me

@@ -2,6 +2,9 @@
 title = 'Toy Diffusion Model'
 date = 2025-01-10T07:07:07+01:00
 draft = false
+description = "Building a small DDPM from scratch in PyTorch to recover color gradients from noise, with the paper's equations explained along the way."
+math = true
+aliases = ['/posts/part1_toy_model/']
 +++
 
 ## What even is Diffusion?
@@ -31,7 +34,7 @@ The reparameterization trick is what allows us to write our forward process in c
 <figcaption><code>Section 2: Background</code> in <a href="https://arxiv.org/pdf/2006.11239#page=2">Denoising Diffusion Probabilistic Models</a></figcaption>
 
 ### Equation 1: Reverse Process
-$p$ is a **probability density function** that represents the **reverse** process, the process of adding noise. 
+$p$ is a **probability density function** that represents the **reverse** process, the process of removing noise. 
 
 Let's start with the notation $p(x_T) = N(x_T; 0, I)$. $N$ is a normal distribution. $0$ is the mean (centered at zero). $I$ is the identity matrix representing the covariance (meaning that elements are independent with unit variance). It describes the distribution of completely random noise, which is the starting point $x_T$.
 
@@ -41,9 +44,9 @@ To implement this in our code, we will be **sampling**. We will start with a sam
 
 ### Equation 2: Forward/Diffusion Process
 
-$q$ is a a probability density function that represents the **forward** or **diffusion** process, the process of adding noise. We apply noise in small steps T, where each $\beta_t$ is a scalar that controls the variance of the normal distribution. Since we take the square root of 1 - $\beta_t$, every $\beta_t$ will less than or equal to 1. We implement the variance schedule $\beta_t$ in [Variance Schedule](##variance-schedule).
+$q$ is a probability density function that represents the **forward** or **diffusion** process, the process of adding noise. We apply noise in small steps T, where each $\beta_t$ is a scalar that controls the variance of the normal distribution. Since we take the square root of 1 - $\beta_t$, every $\beta_t$ will less than or equal to 1. We implement the variance schedule $\beta_t$ in [Variance Schedule](#variance-schedule).
 
-Just like the **reverse* process, the forward process is also a product of Gaussian/normal distributions. Note that every Gaussian is independent of each other. To calculate the distribution $q(x_t)$, we only need $x_{t-1}$ and the $\beta_t$ value corresponding to the step number. All pixels and color channels are noised independently. 
+Just like the **reverse** process, the forward process is also a product of Gaussian/normal distributions. Note that every Gaussian is independent of each other. To calculate the distribution $q(x_t)$, we only need $x_{t-1}$ and the $\beta_t$ value corresponding to the step number. All pixels and color channels are noised independently. 
 
 ## Creating dataset
 

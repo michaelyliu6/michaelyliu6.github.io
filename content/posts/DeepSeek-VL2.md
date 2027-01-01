@@ -7,7 +7,7 @@ TocOpen = false
 +++
 
 
-![](ref/DeepSeek-VLM2.png)
+![](/posts/ref/DeepSeek-VLM2.png)
 
 
 - `b`: Batch size
@@ -23,7 +23,7 @@ TocOpen = false
 - `prefix_tokens`: Number of class tokens
 
 ### VLM Architecture
-![](ref/DeepSeek-VLM-arch2.png)
+![](/posts/ref/DeepSeek-VLM-arch2.png)
 
 
 

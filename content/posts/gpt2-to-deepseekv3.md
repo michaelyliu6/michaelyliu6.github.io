@@ -2,6 +2,7 @@
 title = 'Understanding Modern LLM Architectures with DeepSeek-V3'
 date = 2024-12-14T07:07:07+01:00
 draft = true
+math = true
 +++
 
 
@@ -102,7 +103,7 @@ Since the Multi-Head Attention was first introduced in "Attention is All You Nee
 
 LLMs generate text one token at a time, in a process called autoregressive generation. The output at each step becomes part of the input for the next step. Every time the model generates a new token, it re-calculates values from previous iterations which is extremely wasteful, especially for longer context lengths. The biggest bottleneck for long context is the attention mechanism because the cost of its pairwise comparisons between tokens scale quadratically $O(n^2)$ with sequence length. The KV cache address this issue by caching Keys and Values from previous iterations. 
 
-![KV Cache](ref/kv-cache.png)
+![KV Cache](/posts/ref/kv-cache.png)
 
 ---
 </details>
@@ -128,7 +129,7 @@ Compared to dense MLP/Feed-Forward layers, sparse MoE layers are beneficial for 
 While there were open source LLMs that used the MoE architecture, such as in Mixtral's [Mixture of Experts](https://arxiv.org/pdf/2401.04088), most of the frontier open source models were based around Llama (up to Llama 3.2 as of DeepSeek-V3's release) and still used dense MLP/Feed-Forward layers. DeepSeek-V3 made key innovations that addressed common issues in traditional MoE architectures such as routing instability and collapse, load imbalance, communication overhead, etc.
 
 <p align="center">
-  <img src="ref/DeepSeekMoE.png" alt="DeepSeekMoE">
+  <img src="/posts/ref/DeepSeekMoE.png" alt="DeepSeekMoE">
 </p>
 <p align="center"><em>Figure 1: DeepSeekMoE Architecture Overview</em></p>
 

@@ -1,0 +1,22 @@
+{{- /* Adds width/height for local images so pages don't jump while they load. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- $attributes := merge .Attributes (dict "alt" .Text "title" .Title "loading" "lazy") -}}
+{{- if not $u.IsAbs -}}
+  {{- $file := path.Join "static" $u.Path -}}
+  {{- if not (fileExists $file) }}{{ $file = path.Join "content" $u.Path }}{{ end -}}
+  {{- with .PageInner.Resources.Get (strings.TrimPrefix "./" $u.Path) -}}
+    {{- $src = .RelPermalink -}}
+  {{- else -}}
+    {{- if fileExists $file -}}
+      {{- with imageConfig $file -}}
+        {{- $attributes = merge $attributes (dict "width" (string .Width) "height" (string .Height)) -}}
+      {{- end -}}
+    {{- else -}}
+      {{- warnf "Image %q in %q was not found" $src .PageInner.File.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src }}"
+  {{- range $k, $v := $attributes }}{{ if $v }}{{ printf " %s=\"%s\"" $k ($v | transform.HTMLEscape) | safeHTMLAttr }}{{ end }}{{ end -}}>
+{{- /**/ -}}
