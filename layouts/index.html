@@ -1,15 +1,6 @@
 {{- define "main" }}
-{{- with site.Params.home }}
-<header class="hero">
-  <h1>{{ .title }}</h1>
-  <div class="hero-intro">{{ .intro | $.Page.RenderString (dict "display" "block") }}</div>
-  {{ partial "social_icons.html" (dict) }}
-  {{- with .banner }}
-  <figure class="hero-art">
-    <img class="nozoom" src="{{ .image | relURL }}" width="1440" height="240" alt="{{ .alt }}">
-    <figcaption>{{ .caption }}</figcaption>
-  </figure>
-  {{- end }}
-</header>
-{{- end }}
+<article class="home post-content">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
 {{- end }}

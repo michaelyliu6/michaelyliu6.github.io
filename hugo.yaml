@@ -1,82 +1,19 @@
 baseURL: https://michaelyliu6.github.io
 languageCode: en-us
 title: Michael Liu
+theme: [PaperMod]
 
 # No blog, so no feeds, tags or categories
 disableKinds: [RSS, taxonomy, term]
 
-theme: ["PaperMod"]
-
-markup:
-  goldmark:
-    renderer:
-      unsafe: true
-    extensions:
-      passthrough:
-        delimiters:
-          block:
-          - - \[
-            - \]
-          - - $$
-            - $$
-          inline:
-          - - \(
-            - \)
-        enable: true
-
 params:
-    Author: Michael Liu
+    author: Michael Liu
+    description: Software engineer at AWS Security. Interested in AI safety and alignment.
+    images: [/assets/images/og.png]
     defaultTheme: auto
-    ShowReadingTime: true
-    ShowShareButtons: true
-    ShowPostNavLinks: true
-    ShowBreadCrumbs: true
-    ShowCodeCopyButtons: true
-    ShowToc: true
-    TocOpen: true
-    
-    description: Michael Liu is a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society.
-    images:
-        - /assets/images/og.png
-
-    home:
-        title: Michael Liu
-        intro: |
-            Hi there! I'm a software engineer interested in AI safety, alignment, capabilities, and building AI systems that are beneficial to society.
-
-            Please feel free to [reach out](mailto:michaelyliu6@gmail.com) if you have any questions or want to chat.
-        banner:
-            image: /assets/images/denoise.webp
-            alt: A strip of colored pixels, pure noise on the left, resolving into a smooth blue to orange gradient on the right.
-            caption: From noise to a color gradient, the idea behind diffusion models
-
-    socialIcons: # optional
-      - name: "GitHub"
-        url: "https://github.com/michaelyliu6"
-      - name: "LinkedIn"
-        url: "https://www.linkedin.com/in/michael-liu-a14932197/"
-      - name: "Email"
-        url: "mailto:michaelyliu6@gmail.com"   
-      - name: "X"
-        url: "https://x.com/michaelyliu6"   
-      - name: "BuyMeACoffee"
-        url: "https://buymeacoffee.com/myliu6"
-
+    hideFooter: true
+    hideCitation: true
+    disableAnchoredHeadings: true
+    disableScrollToTop: true
     assets:
         disableHLJS: true
-
-menu:
-    main:
-        - identifier: learning-resources
-          name: Resources
-          url: /learning-resources/
-          weight: 17
-        - identifier: resume
-          name: Resume
-          # No leading slash: Hugo lowercases the path if there is one, which breaks the link
-          url: Michael_Liu_Resume_2025_Aug.pdf
-          weight: 18
-        - identifier: about
-          name: About
-          url: /about/
-          weight: 20
