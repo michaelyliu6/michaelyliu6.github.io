@@ -19,9 +19,5 @@ Before that, data transfer metering at AWS: 140 PB and $11 million in revenue a 
   Made me doubt that humans generalize out of distribution either.
 - [Hyung Won Chung at Stanford CS25](https://youtu.be/orDKvo8h71o?t=124)
   Structure that helps today is what holds you back at scale.
-- [AlphaGo](https://youtu.be/WXuK6gekU1Y)
-  What will the next Move 37 be?
-- [Andrew Ng on reading papers](https://youtu.be/733m6qBH-jI)
-  Don't read them start to finish.
 
 [More links](/learning-resources/)
