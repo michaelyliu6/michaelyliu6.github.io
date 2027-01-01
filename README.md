@@ -9,9 +9,7 @@ hugo server   # preview at http://localhost:1313
 
 Pushing to `main` builds and deploys through GitHub Actions. `public/` is build output and is not committed.
 
-- `content/`: pages. Set `math: true` in a page's front matter to load MathJax.
+- `content/_index.md`: the home page. `content/learning-resources.md`: the links page.
 - `drafts/`: unfinished writing. Not built or published.
-- `static/assets/images/`: images, referenced as `/assets/images/...`.
-- `data/projects.yaml`: project cards on the home page.
-- `hugo.yaml`: home page intro, menu and social links.
+- `hugo.yaml`: site settings.
 - `layouts/`, `assets/`: overrides on top of the theme.

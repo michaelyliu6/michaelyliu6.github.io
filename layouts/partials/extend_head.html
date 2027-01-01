@@ -1,8 +1,0 @@
-{{- /* MathJax is large, so only pages with `math = true` in their front matter load it. */ -}}
-{{- if .Params.math }}
-{{ partial "math.html" . }}
-{{- end }}
-{{- if .IsPage }}
-{{- $zoom := resources.Get "js/zoom.js" | minify | fingerprint }}
-<script defer src="{{ $zoom.RelPermalink }}" integrity="{{ $zoom.Data.Integrity }}"></script>
-{{- end }}
