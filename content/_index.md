@@ -7,7 +7,7 @@ Software engineer at AWS Security. Interested in AI safety and alignment.
 
 Before that, data transfer metering at AWS: 140 PB and $11 million in revenue a day.
 
-[Resume](/Michael_Liu_Resume_2025_Aug.pdf) · [GitHub](https://github.com/michaelyliu6) · [LinkedIn](https://www.linkedin.com/in/michael-liu-a14932197/) · [X](https://x.com/michaelyliu6) · [Email](mailto:michaelyliu6@gmail.com)
+[Resume](/Michael_Liu_Resume_2025_Aug.pdf) · [GitHub](https://github.com/michaelyliu6) · [LinkedIn](https://www.linkedin.com/in/michael-liu-a14932197/) · [Email](mailto:michaelyliu6@gmail.com)
 
 ## Worth your time
 
