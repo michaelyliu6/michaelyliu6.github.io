@@ -17,6 +17,7 @@ AI
 : [Big Blob of Compute](https://kevinroose.substack.com/api/v1/file/7087c3ff-0f96-4e38-9e7e-1d0be092d61a.pdf)
 : [Bias](https://en.wikipedia.org/wiki/Inductive_bias)
 : [Goodhart's law](https://en.wikipedia.org/wiki/Goodhart%27s_law)
+: [Moravec's paradox](https://en.wikipedia.org/wiki/Moravec%27s_paradox)
 
 Economics
 : [Ideas get harder to find](https://web.stanford.edu/~chadj/IdeaPF.pdf)
@@ -28,6 +29,9 @@ Economics
 : [Bottlenecks](https://www.nber.org/books-and-chapters/economics-transformative-ai/we-wont-be-missed-work-and-growth-agi-world)
 : [Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)
 : [Comparative advantage](https://en.wikipedia.org/wiki/Comparative_advantage)
+
+Learning
+: [Spaced repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
 
 ## Worth your time
 
