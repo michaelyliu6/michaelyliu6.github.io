@@ -30,8 +30,9 @@ Economics
 : [Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)
 : [Comparative advantage](https://en.wikipedia.org/wiki/Comparative_advantage)
 
-Learning
+Other
 : [Spaced repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
+: [Moral progress](https://en.wikipedia.org/wiki/Moral_progress)
 
 ## Worth your time
 
