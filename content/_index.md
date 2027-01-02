@@ -31,7 +31,7 @@ Economics
 : [Comparative advantage](https://en.wikipedia.org/wiki/Comparative_advantage)
 
 Other
-: [Spaced repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
+: [Spaced repetition](https://notes.andymatuschak.org/Spaced_repetition_memory_system)
 : [Moral progress](https://en.wikipedia.org/wiki/Moral_progress)
 
 ## Worth your time
